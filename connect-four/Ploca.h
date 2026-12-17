@@ -337,6 +337,7 @@ bool Ploca::pobjeda(Igrac a){
     int istih_za_redom;
     int x = stupac;
     int y = zadnji_popunjen[stupac];
+    if (y < 0) return false; //stupac je prazan
     //moramo provjerit sva cetri smjera ima li pobjede
     //L-D
     istih_za_redom = 1;

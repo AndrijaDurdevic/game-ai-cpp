@@ -1,0 +1,11 @@
+build/
+.vscode/
+.vs/
+.ipynb_checkpoints/
+*.exe
+*.o
+*.obj
+
+# Third-party fonts used by Connect Four; not redistributable here (see README)
+connect-four/*.ttf
+connect-four/*.TTF
